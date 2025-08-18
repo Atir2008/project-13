@@ -18,7 +18,7 @@
          position: relative;
           right: -4em;
     }
-    .container{
+    .atircontainer{
 
         flex-direction: column;
         position: relative;
@@ -64,6 +64,10 @@
     p{
         font-size: 0.9em;
     }
+    .ak10{
+        position: relative;
+        top: -30em;
+    }
 }
 
 
@@ -76,62 +80,7 @@
     
 
 }
-body{
-    background-color: black;
-    color: white;
-}
-.logo{
-    height: auto;
-    width: 100%;
-}
-.logoimg{
-    
-    width:15em;
-    height: auto;
-   
-}
-.navdiv{
-    display: flex;
-    justify-content: space-around;
 
-}
-ul{
-    display: flex;
-    gap: 5px;
-    justify-content: center;
-    margin-right: 10em;
-    margin-top: 3em;
-    font-size: 1.2em;
-}
-.buttons{
-display: flex;
-gap:2em;
-align-items: center;
-width:30% ;
-max-width: 100%;
-padding: auto;
-
-}
-
-.bt1{
-    border-radius: 10px;
-    border: 1px solid white;
-    width: 60%;
-    height:30px;
-    background-color:transparent;
-    color: white;
-    
-}
-
-.bt2{
-    border-radius: 10px;
-    border: 1px solid white;
-    width: 60%;
-    height:30px;
-    background-color: orangered;
-    color: white;
-    
-}
     
 .banner{
     margin-top: 1em;
@@ -154,7 +103,11 @@ padding: auto;
 
 }
 
-.card button{
+
+.card{
+    background-color: white;
+}
+.atir{
      border-radius: 10px;
     border: 1px solid white;
     width: 50%;
@@ -168,21 +121,30 @@ padding: auto;
     
     
 }
+.akbutton{
+    position: relative;
+    top: 2em;
+}
 
-.card img{
-    background-color: white;
-    max-width:100% ;
+ .imagesofdiv{
+        max-width:100% ;
+    object-fit: cover;
+    background-position: center;
+    background-color: transparent;
+     background-color: white;
     height: auto;
     
      display: flex;
      justify-content: center;
-}
+
+} 
 
 
-.container{
+.atircontainer{
     display: flex;
     justify-content: center;
     gap: 60px;
+    
     max-width: 100%;
 }
 
@@ -244,7 +206,7 @@ padding: auto;
 
 .secbt{
     border: 1px solid white;
-    width: 10%;
+     width: 10em;
     margin-right: -2em;
     border-radius: 10px;
     height: 3em;
@@ -255,7 +217,7 @@ padding: auto;
 
 .secbt2{
     border: 1px solid white;
-    width: 10%;
+    width: 10em;
     margin-top: 2em;
     border-radius: 10px;
     height: 3em;
@@ -310,7 +272,7 @@ padding: auto;
 }
 
 .imgtree>img{
-    width: 30%;
+    width: 50%;
     max-width: 100%;
     height: auto;
 }
@@ -319,7 +281,7 @@ padding: auto;
     display: flex;
     justify-content: flex-end;
     align-items: flex-end;
-    max-width: 50%;
+    max-width: 100%;
     text-align: justify;
     margin-top: -8em;
     margin-left: 27em;
@@ -327,11 +289,24 @@ padding: auto;
     
    
 }
+.treeaddress p{
+    
+    
+    text-align: justify;
+    position: relative;
+    right: 6em;
+    top: 2em;
+}
+
+
+
 
 .treeaddress>.rootbt{
     border: 1px solid white;
-    width: 30%;
-    height: 2.5em;
+    width: 10em;
+    height: 3em;
+    /* position: relative;
+    right: 45rem ; */
     border-radius: 10px;
     background-color: lightgreen;
 }
@@ -418,7 +393,7 @@ footer>p{
 
     .ak10{
         height: auto;
-        width: 15%;
+        width: 20%;
         max-width: 100%;
         
     } 
@@ -426,7 +401,7 @@ footer>p{
     .footerdiv{
         justify-content: space-between;
     }
-.ak1{
+/* .ak1{
     display: flex;
   
     flex-direction: column;
@@ -442,14 +417,37 @@ footer>p{
     margin-left: 10em;
 
 
+} */
+
+.navu{
+    background-color: black ;
 }
 
-
+.at{
+    /* display: flex;
+    justify-content: space-around; */
+    background-color: black !important   ;
+    color: black;
+}
+.aatir{
+    border: 1px solid white;
+    border-radius: 12px ;
+    width: 150px;
+    height: 50px;
+    color: white;
+   
+    background-color: transparent;
+}
+.at2{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 20em !important ; 
+}
 .links{
     display: flex;
     flex-direction: column;
-    margin-left: 40em;
-    margin-top: -21em;
+    margin-left: 10em;
+    margin-top: 0em;
     gap: 10em;
     
     
